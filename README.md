@@ -2,6 +2,8 @@
 
 **Senior Software Engineer · Software Architect · Technology Entrepreneur**
 
+[Connect with me on LinkedIn](https://www.linkedin.com/in/vahid-roozbahani-071494122)
+
 I design and build software products at the intersection of full-stack engineering, financial technology, infrastructure automation, and AI-enabled systems.
 
 My approach is to translate complex requirements into practical, maintainable software — from system architecture and API design to frontend applications, data pipelines, deployment, and ongoing operations.
