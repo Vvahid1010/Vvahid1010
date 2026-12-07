@@ -10,13 +10,11 @@ My approach is to translate complex requirements into practical, maintainable so
 
 ## Featured project: Node Agent
 
-Deploying and updating several apps on Linux meant repeating the same steps on each host. I built Node Agent to install and update apps from one panel and track the outcome of each operation.
+I built Node Agent to cut out repetitive terminal work when deploying and updating apps across Linux hosts. From one panel, I can select an app and version, run the operation on the chosen host, and inspect its progress and result.
 
-```mermaid
-flowchart LR
-    A[Choose an app and version] --> B[Install or update on the selected Linux host]
-    B --> C[Review the result in Node Agent]
-```
+![Node Agent workflow: choose a release, deploy, follow progress, and inspect blockers.](assets/node-agent-workflow.svg)
+
+**What it brings together:** versioned app installs and updates, systemd service management, and shared authentication across apps.
 
 ## Engineering focus
 
