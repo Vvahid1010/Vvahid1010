@@ -1,4 +1,4 @@
-# Vahid
+# Vahid Roozbahani
 
 **Senior Software Engineer · Software Architect · Technology Entrepreneur**
 
@@ -7,6 +7,16 @@
 I design and build software products at the intersection of full-stack engineering, financial technology, infrastructure automation, and AI-enabled systems.
 
 My approach is to translate complex requirements into practical, maintainable software — from system architecture and API design to frontend applications, data pipelines, deployment, and ongoing operations.
+
+## Featured project: Node Agent
+
+Deploying and updating several apps on Linux meant repeating the same steps on each host. I built Node Agent to install and update apps from one panel and track the outcome of each operation.
+
+```mermaid
+flowchart LR
+    A[Choose an app and version] --> B[Install or update on the selected Linux host]
+    B --> C[Review the result in Node Agent]
+```
 
 ## Engineering focus
 
@@ -20,7 +30,6 @@ My approach is to translate complex requirements into practical, maintainable so
 
 | Project | Focus |
 | --- | --- |
-| **Node Agent** | Infrastructure management, service automation, and operational tooling. |
 | **Chapary Trade** | Market-data processing, trading workflows, broker integrations, and financial analytics. |
 | **Chapary Wallet Manager** | Digital-asset infrastructure, blockchain integrations, and wallet management. |
 | **Mizfood** | Full-stack commercial software and product development. |
